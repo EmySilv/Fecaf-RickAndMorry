@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Personagens — Desenhos dos anos 90/2000</title>
+  <link rel="stylesheet" href="style/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Galeria de Personagens - Rick and Morty</h1>
+    <p class="subtitle">Consumo de API em tempo real</p>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <input id="search-input" type="search" placeholder="Buscar personagem por nome..." />
+      <button id="search-btn">Buscar</button>
+      <div id="status-text" aria-live="polite"></div>
+    </section>
+
+    <section class="view-tabs" aria-label="Visualização">
+      <button id="tab-all" class="tab active" data-view="all">Todos</button>
+      <button id="tab-favs" class="tab" data-view="favorites">Favoritos</button>
+    </section>
+
+    <section id="cards-container" class="cards-grid">
+    </section>
+
+    <nav class="pagination" id="pagination">
+      <button id="prev-btn" disabled>Anterior</button>
+      <span id="page-info">Página 1</span>
+      <button id="next-btn">Próxima</button>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>Feito como projeto de Front-End — API exemplo: Rick and Morty</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
